@@ -1,0 +1,46 @@
+C:\Users\MOH_S\OneDrive\Documents\Visual Studio 2015\Projects\ums school\ums school\bin\Debug\ums school.exe.config
+C:\Users\MOH_S\OneDrive\Documents\Visual Studio 2015\Projects\ums school\ums school\bin\Debug\ums school.exe
+C:\Users\MOH_S\OneDrive\Documents\Visual Studio 2015\Projects\ums school\ums school\bin\Debug\ums school.pdb
+C:\Users\MOH_S\OneDrive\Documents\Visual Studio 2015\Projects\ums school\ums school\obj\Debug\ums school.csprojResolveAssemblyReference.cache
+C:\Users\MOH_S\OneDrive\Documents\Visual Studio 2015\Projects\ums school\ums school\obj\Debug\ums_school.home.resources
+C:\Users\MOH_S\OneDrive\Documents\Visual Studio 2015\Projects\ums school\ums school\obj\Debug\ums_school.Properties.Resources.resources
+C:\Users\MOH_S\OneDrive\Documents\Visual Studio 2015\Projects\ums school\ums school\obj\Debug\ums school.csproj.GenerateResource.Cache
+C:\Users\MOH_S\OneDrive\Documents\Visual Studio 2015\Projects\ums school\ums school\obj\Debug\ums school.exe
+C:\Users\MOH_S\OneDrive\Documents\Visual Studio 2015\Projects\ums school\ums school\obj\Debug\ums school.pdb
+C:\Users\MOH_S\OneDrive\Documents\Visual Studio 2015\Projects\ums school\ums school\obj\Debug\ums_school.login.resources
+C:\Users\MOH_S\OneDrive\Documents\Visual Studio 2015\Projects\ums school\ums school\obj\Debug\ums_school.student.resources
+C:\Users\MOH_S\OneDrive\Documents\Visual Studio 2015\Projects\ums school\ums school\obj\Debug\ums_school.add.resources
+C:\Users\MOH_S\OneDrive\Documents\Visual Studio 2015\Projects\ums school\ums school\obj\Debug\ums_school.add_degray.resources
+C:\Users\MOH_S\OneDrive\Documents\Visual Studio 2015\Projects\ums school\ums school\obj\Debug\ums_school.degray.resources
+C:\Users\MOH_S\OneDrive\Documents\Visual Studio 2015\Projects\ums school\ums school\obj\Debug\ums_school.admin.resources
+C:\Users\MOH_S\OneDrive\Documents\Visual Studio 2015\Projects\ums school\ums school\obj\Debug\ums_school.reception.resources
+C:\Users\MOH_S\OneDrive\Documents\Visual Studio 2015\Projects\ums school\ums school\obj\Debug\ums_school.users.resources
+C:\Users\MOH_S\OneDrive\Documents\Visual Studio 2015\Projects\ums school\ums school\obj\Debug\ums_school.information.resources
+C:\Users\MOH_S\OneDrive\Documents\Visual Studio 2015\Projects\ums school\ums school\obj\Debug\ums_school.setting.resources
+C:\Users\MOH_S\OneDrive\Documents\Visual Studio 2015\Projects\ums school\ums school\obj\Debug\ums_school.student_re.resources
+C:\Users\MOH_S\OneDrive\Documents\Visual Studio 2015\Projects\ums school\ums school\obj\Debug\ums_school.re_1.resources
+C:\Users\MOH_S\OneDrive\Documents\Visual Studio 2015\Projects\ums school\ums school\obj\Debug\ums_school.re_2.resources
+C:\Users\MOH_S\OneDrive\Documents\Visual Studio 2015\Projects\ums school\ums school\obj\Debug\ums_school.degray_re.resources
+E:\نسخه احتياطيه\v21\ums school\ums school\bin\Debug\ums school.exe.config
+E:\نسخه احتياطيه\v21\ums school\ums school\obj\Debug\ums school.exe
+E:\نسخه احتياطيه\v21\ums school\ums school\obj\Debug\ums school.pdb
+E:\نسخه احتياطيه\v21\ums school\ums school\bin\Debug\ums school.exe
+E:\نسخه احتياطيه\v21\ums school\ums school\obj\Debug\ums school.csprojResolveAssemblyReference.cache
+E:\نسخه احتياطيه\v21\ums school\ums school\obj\Debug\ums_school.add.resources
+E:\نسخه احتياطيه\v21\ums school\ums school\obj\Debug\ums_school.add_degray.resources
+E:\نسخه احتياطيه\v21\ums school\ums school\obj\Debug\ums_school.admin.resources
+E:\نسخه احتياطيه\v21\ums school\ums school\obj\Debug\ums_school.degray.resources
+E:\نسخه احتياطيه\v21\ums school\ums school\obj\Debug\ums_school.degray_re.resources
+E:\نسخه احتياطيه\v21\ums school\ums school\obj\Debug\ums_school.home.resources
+E:\نسخه احتياطيه\v21\ums school\ums school\obj\Debug\ums_school.information.resources
+E:\نسخه احتياطيه\v21\ums school\ums school\obj\Debug\ums_school.login.resources
+E:\نسخه احتياطيه\v21\ums school\ums school\obj\Debug\ums_school.Properties.Resources.resources
+E:\نسخه احتياطيه\v21\ums school\ums school\obj\Debug\ums_school.reception.resources
+E:\نسخه احتياطيه\v21\ums school\ums school\obj\Debug\ums_school.re_1.resources
+E:\نسخه احتياطيه\v21\ums school\ums school\obj\Debug\ums_school.re_2.resources
+E:\نسخه احتياطيه\v21\ums school\ums school\obj\Debug\ums_school.setting.resources
+E:\نسخه احتياطيه\v21\ums school\ums school\obj\Debug\ums_school.student.resources
+E:\نسخه احتياطيه\v21\ums school\ums school\obj\Debug\ums_school.student_re.resources
+E:\نسخه احتياطيه\v21\ums school\ums school\obj\Debug\ums_school.users.resources
+E:\نسخه احتياطيه\v21\ums school\ums school\obj\Debug\ums school.csproj.GenerateResource.Cache
+E:\نسخه احتياطيه\v21\ums school\ums school\bin\Debug\ums school.pdb
